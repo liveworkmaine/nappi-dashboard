@@ -1,0 +1,33 @@
+﻿MID-MONTH BEER DEPLETION REPORT 
+PAGE 64 
+==================================================================================================================================== FB FLIGHT DECK BREWING 
+==================================================================================================================================== 
+NAPPI BEGINNING ENDING PRODUCT TRANS TRANS RETURN CODE FAMILY INVENTORY INVENTORY SALES RECEIPTS IN OUT TO ADJUST SUPPLIER 
+45000 FLIGHT DECK P3 PALE 4PK CN 80 106 30 56 
+45003 FLIGHT DECK P3 PALE 1/6BBL 5 16 1 12 
+45004 FLIGHT DECK P3 PALE 1/2BBL 5 5 
+45005 FLIGHT DECK SUBHUNTER 4PK 44 18 26 
+45008 FLIGHT DECK SUBHUNTER 1/6B 7 4 3 
+45010 FLIGHT DECK WINGS 4PK CAN 32 40 20 28 
+45013 FLIGHT DECK WINGS 1/6BBL 5 3 2 
+45015 FLIGHT DECK PLANE BEER 6PK 35 21 14 
+45018 FLIGHT DECK PLANE BEER 1/6 5 12 5 12 
+45020 FLIGHT DECK REMOVE BF 4PK 11 29 10 28 
+45023 FLIGHT DECK REMOVE BF 1/6B 
+45025 FLIGHT DECK MUNICH LAY 4PK 11 10 1 
+45028 FLIGHT DECK MUNICH LAY 1/6 7 7 
+45030 FLIGHT DECK PUDDLE JMP 4PK 
+45033 FLIGHT DECK PUDDLE JMP 1/6 
+45035 FLIGHT DECK MAINE PILS 4PK 20 14 6 
+45038 FLIGHT DECK MAINE PILS 1/6 5 4 1 
+45040 FLIGHT DECK CZECHLIST 4PK 
+45043 FLIGHT DECK CZECHLIST 1/6B 
+45045 FLIGHT DECK VUELO NOCT 6PK 
+45048 FLIGHT DECK VUELO NOCT 1/6 
+------------------------------------------------------------------------------------------------------------------------------------ 
+ **** TOTAL FDB FLIGHT DECK BREWING 
+272 289 119 136 
+------------------------------------------------------------------------------------------------------------------------------------ ==================================================================================================================================== 
+***** TOTAL FB FLIGHT DECK BREWING 
+272 289 119 136 
+====================================================================================================================================
